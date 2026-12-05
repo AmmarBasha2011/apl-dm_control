@@ -1,0 +1,20 @@
+{
+  "name": "dm_control",
+  "package": "dm_control",
+  "version": "1.0.0",
+  "title": "مكتبة dm_control — مكتبة dm_control للغة APL للغة APL",
+  "description": "مكتبة dm_control للغة APL. كلمات عربية للغة APL تلف حزمة dm_control.",
+  "entry": "dm_control_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dm_control"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dm_control"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dm_control"
+}
