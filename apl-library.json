@@ -3,7 +3,7 @@
  "package": "dm_control",
  "version": "1.0.0",
  "title": "مكتبة dm_control للغة APL",
- "description": "مكتبة dm_control للغة APL. كلمات عربية للغة APL تلف حزمة dm_control.",
+ "description": "بيئات تحكّم متصل وروابط MuJoCo بأسماء عربية: توليد الروابط وفهرستها.",
  "entry": "dm_control_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
